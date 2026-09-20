@@ -1,5 +1,3 @@
-# Stream Cipher Many-Time Pad Attack
-
 ## Overview
 
 Data is encrypted by generating a keystream and XORing it with the plaintext ($C = P \oplus K$). If the same key is used to encrypt multiple different messages, an attacker can XOR two ciphertexts together to eliminate the key entirely:
