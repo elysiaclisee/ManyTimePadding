@@ -10,12 +10,12 @@ This script uses two primary techniques:
    
 2. After getting the vague plaintext, we can guess the remaining characters and put that plaintext as the input for the file refine_key.py. By XORing the guessed plaintext with the target ciphertext, we can refine the key ($K = C \oplus P$). Applying this refined key to the other ciphertexts to confirm the accuracy.
 
-## Usage
+## Install
 1. Ensure you have Python 3 installed.
 2. Run the script from your terminal:
 
 ```bash
-python decrypt.py
+python solve.py
 ```
 
 ## Disclaimer
